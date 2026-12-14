@@ -1,0 +1,26 @@
+Campaign Analytics ETL Run Log
+
+Run time: 2026-11-02T08:39:43
+
+Input
+Rows read from campaign_activity_raw.csv: 1005
+
+Output
+Rows written to campaign_activity_clean.csv: 1000
+Rows written to dim_date.csv: 730
+
+Cleaning results
+Duplicate Activity_ID rows removed: 5
+Seeded issues verified as resolved: 32 of 32
+Data-quality checks passed: 14 of 14
+Reconciliation checks passed: 5 of 5
+
+Output files
+data/processed/campaign_activity_clean.csv
+data/processed/dim_date.csv
+reports/data_quality_report.csv
+reports/missing_data_report.csv
+reports/etl_issue_results.csv
+reports/reconciliation_summary.csv
+
+Final status: PASS

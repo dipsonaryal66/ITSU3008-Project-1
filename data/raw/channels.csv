@@ -1,0 +1,7 @@
+Channel_ID,Channel_Name,Channel_Type,Media_Type,Primary_Funnel_Role
+CH01,Affiliate,Partner,Paid,Acquisition
+CH02,Display,Display Advertising,Paid,Awareness
+CH03,Email,Email Marketing,Owned,Nurture
+CH04,Paid Search,Search Advertising,Paid,Intent
+CH05,Paid Social,Social Advertising,Paid,Awareness
+CH06,Video,Video Advertising,Paid,Awareness

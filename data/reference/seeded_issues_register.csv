@@ -1,0 +1,33 @@
+Issue_ID,Activity_ID,Issue_Type,Field,Seeded_Value,Expected_Clean_Value,Suggested_ETL_Action
+ISS001,ACT0018,Missing value,Spend,,1823.55,Flag as missing and restore or impute using the approved rule.
+ISS002,ACT0045,Missing value,Spend,,1274.29,Flag as missing and restore or impute using the approved rule.
+ISS003,ACT0084,Missing value,Spend,,509.32,Flag as missing and restore or impute using the approved rule.
+ISS004,ACT0127,Missing value,Spend,,3547.85,Flag as missing and restore or impute using the approved rule.
+ISS005,ACT0172,Missing value,Channel,,Display,Recover from Channel_ID mapping.
+ISS006,ACT0209,Missing value,Channel,,Email,Recover from Channel_ID mapping.
+ISS007,ACT0250,Missing value,Channel,,Display,Recover from Channel_ID mapping.
+ISS008,ACT0292,Missing value,Channel,,Affiliate,Recover from Channel_ID mapping.
+ISS009,ACT0338,Inconsistent category,Channel,EMAIL,Email,Standardise using the approved channel mapping.
+ISS010,ACT0382,Inconsistent category,Channel,affiliate,Affiliate,Standardise using the approved channel mapping.
+ISS011,ACT0425,Inconsistent category,Channel,affiliate,Affiliate,Standardise using the approved channel mapping.
+ISS012,ACT0469,Inconsistent category,Channel,affiliate,Affiliate,Standardise using the approved channel mapping.
+ISS013,ACT0513,Invalid numeric value,Spend,-405.63,405.63,Reject negative spend and restore from the validated source.
+ISS014,ACT0558,Invalid numeric value,Spend,-4280.32,4280.32,Reject negative spend and restore from the validated source.
+ISS015,ACT0604,Invalid numeric value,Spend,-790.49,790.49,Reject negative spend and restore from the validated source.
+ISS016,ACT0649,Logical inconsistency,Conversions,15359,989,Flag because conversions must not exceed clicks.
+ISS017,ACT0695,Logical inconsistency,Conversions,820,39,Flag because conversions must not exceed clicks.
+ISS018,ACT0740,Logical inconsistency,Conversions,5360,192,Flag because conversions must not exceed clicks.
+ISS019,ACT0785,Invalid foreign key,Campaign_ID,CMP999,CMP008,Recover Campaign_ID from the Campaign name mapping.
+ISS020,ACT0830,Invalid foreign key,Campaign_ID,CMP999,CMP001,Recover Campaign_ID from the Campaign name mapping.
+ISS021,ACT0874,Invalid foreign key,Campaign_ID,CMP999,CMP009,Recover Campaign_ID from the Campaign name mapping.
+ISS022,ACT0919,Date format inconsistency,Date,02/11/2026,2026-11-02,Parse accepted source formats and standardise to YYYY-MM-DD.
+ISS023,ACT0957,Date format inconsistency,Date,30/11/2026,2026-11-30,Parse accepted source formats and standardise to YYYY-MM-DD.
+ISS024,ACT0988,Date format inconsistency,Date,22/12/2026,2026-12-22,Parse accepted source formats and standardise to YYYY-MM-DD.
+ISS025,ACT0034,Missing value,Leads,,718,Flag as missing and recover from the linked lead summary.
+ISS026,ACT0267,Missing value,Leads,,1027,Flag as missing and recover from the linked lead summary.
+ISS027,ACT0734,Missing value,Leads,,10977,Flag as missing and recover from the linked lead summary.
+ISS028,ACT0006,Duplicate row,Entire row,Exact duplicate appended,Keep one copy,Remove the duplicate using Activity_ID and full-row matching.
+ISS029,ACT0156,Duplicate row,Entire row,Exact duplicate appended,Keep one copy,Remove the duplicate using Activity_ID and full-row matching.
+ISS030,ACT0356,Duplicate row,Entire row,Exact duplicate appended,Keep one copy,Remove the duplicate using Activity_ID and full-row matching.
+ISS031,ACT0656,Duplicate row,Entire row,Exact duplicate appended,Keep one copy,Remove the duplicate using Activity_ID and full-row matching.
+ISS032,ACT0856,Duplicate row,Entire row,Exact duplicate appended,Keep one copy,Remove the duplicate using Activity_ID and full-row matching.

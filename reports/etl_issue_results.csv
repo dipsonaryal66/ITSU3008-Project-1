@@ -1,0 +1,33 @@
+Issue_ID,Activity_ID,Issue_Type,Field,Expected_Clean_Value,Actual_After_ETL,Status
+ISS001,ACT0018,Missing value,Spend,1823.55,1823.55,Resolved
+ISS002,ACT0045,Missing value,Spend,1274.29,1274.29,Resolved
+ISS003,ACT0084,Missing value,Spend,509.32,509.32,Resolved
+ISS004,ACT0127,Missing value,Spend,3547.85,3547.85,Resolved
+ISS005,ACT0172,Missing value,Channel,Display,Display,Resolved
+ISS006,ACT0209,Missing value,Channel,Email,Email,Resolved
+ISS007,ACT0250,Missing value,Channel,Display,Display,Resolved
+ISS008,ACT0292,Missing value,Channel,Affiliate,Affiliate,Resolved
+ISS009,ACT0338,Inconsistent category,Channel,Email,Email,Resolved
+ISS010,ACT0382,Inconsistent category,Channel,Affiliate,Affiliate,Resolved
+ISS011,ACT0425,Inconsistent category,Channel,Affiliate,Affiliate,Resolved
+ISS012,ACT0469,Inconsistent category,Channel,Affiliate,Affiliate,Resolved
+ISS013,ACT0513,Invalid numeric value,Spend,405.63,405.63,Resolved
+ISS014,ACT0558,Invalid numeric value,Spend,4280.32,4280.32,Resolved
+ISS015,ACT0604,Invalid numeric value,Spend,790.49,790.49,Resolved
+ISS016,ACT0649,Logical inconsistency,Conversions,989,989,Resolved
+ISS017,ACT0695,Logical inconsistency,Conversions,39,39,Resolved
+ISS018,ACT0740,Logical inconsistency,Conversions,192,192,Resolved
+ISS019,ACT0785,Invalid foreign key,Campaign_ID,CMP008,CMP008,Resolved
+ISS020,ACT0830,Invalid foreign key,Campaign_ID,CMP001,CMP001,Resolved
+ISS021,ACT0874,Invalid foreign key,Campaign_ID,CMP009,CMP009,Resolved
+ISS022,ACT0919,Date format inconsistency,Date,2026-11-02,2026-11-02,Resolved
+ISS023,ACT0957,Date format inconsistency,Date,2026-11-30,2026-11-30,Resolved
+ISS024,ACT0988,Date format inconsistency,Date,2026-12-22,2026-12-22,Resolved
+ISS025,ACT0034,Missing value,Leads,718,718,Resolved
+ISS026,ACT0267,Missing value,Leads,1027,1027,Resolved
+ISS027,ACT0734,Missing value,Leads,10977,10977,Resolved
+ISS028,ACT0006,Duplicate row,Entire row,Keep one copy,1 row,Resolved
+ISS029,ACT0156,Duplicate row,Entire row,Keep one copy,1 row,Resolved
+ISS030,ACT0356,Duplicate row,Entire row,Keep one copy,1 row,Resolved
+ISS031,ACT0656,Duplicate row,Entire row,Keep one copy,1 row,Resolved
+ISS032,ACT0856,Duplicate row,Entire row,Keep one copy,1 row,Resolved

@@ -1,0 +1,82 @@
+File_Name,Field_Name,Data_Type,Description,Validation_or_Rule
+campaign_activity_raw.csv,Activity_ID,Text,Primary identifier for a campaign activity row.,Required. Unique after duplicate removal.
+campaign_activity_raw.csv,Date,Date,Activity date.,Standard format YYYY-MM-DD after ETL.
+campaign_activity_raw.csv,Campaign_ID,Text,Foreign key to campaigns.csv.,Must exist in campaigns.csv.
+campaign_activity_raw.csv,Campaign,Text,Campaign name from the source dataset.,Must map to Campaign_ID.
+campaign_activity_raw.csv,Channel_ID,Text,Foreign key to channels.csv.,Must exist in channels.csv.
+campaign_activity_raw.csv,Channel,Text,Marketing channel name.,Standardise to the approved channel list.
+campaign_activity_raw.csv,Impressions,Integer,Number of impressions.,Zero or positive.
+campaign_activity_raw.csv,Clicks,Integer,Number of clicks.,0 <= Clicks <= Impressions.
+campaign_activity_raw.csv,Spend,Decimal,Campaign spend for the row.,Zero or positive after cleaning.
+campaign_activity_raw.csv,Leads,Integer,Derived lead count for funnel analysis.,Conversions <= Leads <= Clicks.
+campaign_activity_raw.csv,Conversions,Integer,Number of conversions.,0 <= Conversions <= Leads.
+campaign_activity_raw.csv,Revenue,Decimal,Revenue linked to conversions.,Zero or positive.
+campaigns.csv,Campaign_ID,Text,Campaign master key.,Primary key.
+campaigns.csv,Campaign_Name,Text,Campaign name.,Unique label.
+campaigns.csv,Start_Date,Date,First observed source date.,YYYY-MM-DD.
+campaigns.csv,End_Date,Date,Last observed source date.,YYYY-MM-DD.
+campaigns.csv,Status,Text,Campaign status as at 2026-10-07.,Active or Completed.
+campaigns.csv,Primary_Objective,Text,Main campaign objective.,Approved category.
+campaigns.csv,Budget_Allocated,Decimal,Synthetic budget based on observed spend.,Positive amount.
+campaigns.csv,Default_Attribution_Model,Text,Default attribution rule.,Linear.
+campaigns.csv,Comparison_Attribution_Model,Text,Comparison rule.,Last Touch.
+channels.csv,Channel_ID,Text,Channel master key.,Primary key.
+channels.csv,Channel_Name,Text,Standard channel name.,Unique label.
+channels.csv,Channel_Type,Text,Channel classification.,Reference field.
+channels.csv,Media_Type,Text,Paid or owned classification.,Paid or Owned.
+channels.csv,Primary_Funnel_Role,Text,Typical funnel role.,Reference field.
+leads.csv,Lead_Record_ID,Text,Lead summary key.,Primary key.
+leads.csv,Activity_ID,Text,Link to activity row.,Foreign key.
+leads.csv,Campaign_ID,Text,Campaign key.,Foreign key.
+leads.csv,Channel_ID,Text,Channel key.,Foreign key.
+leads.csv,Lead_Date,Date,Date of lead activity.,YYYY-MM-DD.
+leads.csv,Lead_Source,Text,Channel source.,Approved channel label.
+leads.csv,Lead_Count,Integer,Lead count for the activity row.,Conversions <= Leads <= Clicks.
+leads.csv,Qualified_Lead_Count,Integer,Estimated qualified lead count.,Must not exceed Lead_Count.
+conversions.csv,Conversion_Record_ID,Text,Conversion summary key.,Primary key.
+conversions.csv,Activity_ID,Text,Link to activity row.,Foreign key.
+conversions.csv,Campaign_ID,Text,Campaign key.,Foreign key.
+conversions.csv,Channel_ID,Text,Channel key.,Foreign key.
+conversions.csv,Conversion_Date,Date,Date of conversion activity.,YYYY-MM-DD.
+conversions.csv,Conversion_Count,Integer,Conversions for the activity row.,Zero or positive.
+conversions.csv,Revenue,Decimal,Revenue for the activity row.,Zero or positive.
+conversions.csv,Average_Conversion_Value,Decimal,Revenue divided by conversions.,Zero when conversion count is zero.
+targets.csv,Target_ID,Text,Target row key.,Primary key.
+targets.csv,Campaign_ID,Text,Campaign key.,Foreign key.
+targets.csv,Period_Start,Date,Target period start.,YYYY-MM-DD.
+targets.csv,Period_End,Date,Target period end.,YYYY-MM-DD.
+targets.csv,Budget_Target,Decimal,Planned budget.,Positive amount.
+targets.csv,Impression_Target,Integer,Planned impressions.,Positive integer.
+targets.csv,Click_Target,Integer,Planned clicks.,Positive integer.
+targets.csv,Lead_Target,Integer,Planned leads.,Positive integer.
+targets.csv,Conversion_Target,Integer,Planned conversions.,Positive integer.
+targets.csv,Revenue_Target,Decimal,Planned revenue.,Positive amount.
+tasks.csv,Task_ID,Text,Campaign task key.,Primary key.
+tasks.csv,Campaign_ID,Text,Campaign key.,Foreign key.
+tasks.csv,Task_Name,Text,Task description.,Required.
+tasks.csv,Task_Category,Text,Task category.,"Planning, Creative, Setup, Analytics or Reporting."
+tasks.csv,Assigned_Role,Text,Project role responsible for the task.,Required.
+tasks.csv,Priority,Text,Task priority.,High or Medium.
+tasks.csv,Due_Date,Date,Planned due date.,YYYY-MM-DD.
+tasks.csv,Completion_Date,Date,Actual completion date.,Blank when incomplete.
+tasks.csv,Status,Text,Current task status.,"Completed, In Progress, Not Started or Overdue."
+attribution_conversions.csv,Conversion_ID,Text,Journey-level conversion key.,Primary key.
+attribution_conversions.csv,Customer_ID,Text,Synthetic customer key.,Required.
+attribution_conversions.csv,Campaign_ID,Text,Campaign key.,Foreign key.
+attribution_conversions.csv,Conversion_Date,Date,Conversion date.,YYYY-MM-DD.
+attribution_conversions.csv,Conversion_Value,Decimal,Synthetic conversion value.,Positive amount.
+touchpoints.csv,Touchpoint_ID,Text,Touchpoint key.,Primary key.
+touchpoints.csv,Conversion_ID,Text,Link to attribution conversion.,Foreign key.
+touchpoints.csv,Customer_ID,Text,Synthetic customer key.,Must match the conversion record.
+touchpoints.csv,Campaign_ID,Text,Campaign key.,Foreign key.
+touchpoints.csv,Touchpoint_Date,Date,Marketing contact date.,On or before Conversion_Date.
+touchpoints.csv,Touchpoint_Order,Integer,Sequence in the journey.,Starts at 1.
+touchpoints.csv,Channel_ID,Text,Channel key.,Foreign key.
+touchpoints.csv,Channel_Name,Text,Standard channel name.,Must match Channel_ID.
+seeded_issues_register.csv,Issue_ID,Text,Expected issue key.,Primary key.
+seeded_issues_register.csv,Activity_ID,Text,Affected activity row.,Reference field.
+seeded_issues_register.csv,Issue_Type,Text,Seeded data problem type.,Testing reference.
+seeded_issues_register.csv,Field,Text,Affected field.,Testing reference.
+seeded_issues_register.csv,Seeded_Value,Text,Inserted bad or missing value.,Testing reference.
+seeded_issues_register.csv,Expected_Clean_Value,Text,Expected value after ETL.,Used to verify cleaning.
+seeded_issues_register.csv,Suggested_ETL_Action,Text,Expected treatment rule.,Used in test design.

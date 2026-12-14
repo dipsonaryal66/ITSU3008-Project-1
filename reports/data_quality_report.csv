@@ -1,0 +1,15 @@
+Check,Before_ETL,After_ETL,Expected_After_ETL,Status
+Rows,1005,1000,1000,Pass
+Duplicate rows,5,0,0,Pass
+Duplicate Activity_ID values,5,0,0,Pass
+Missing Spend,4,0,0,Pass
+Missing Channel,4,0,0,Pass
+Inconsistent Channel labels,4,0,0,Pass
+Negative Spend,3,0,0,Pass
+Conversions greater than Clicks,3,0,0,Pass
+Leads greater than Clicks,0,0,0,Pass
+Conversions greater than Leads,3,0,0,Pass
+Invalid Campaign_ID,3,0,0,Pass
+Invalid Channel_ID,0,0,0,Pass
+Non-ISO Date values,3,0,0,Pass
+Missing Leads,3,0,0,Pass

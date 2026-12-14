@@ -1,0 +1,13 @@
+Campaign_ID,Campaign_Name,Start_Date,End_Date,Status,Primary_Objective,Budget_Allocated,Default_Attribution_Model,Comparison_Attribution_Model
+CMP001,always-on-brand,2025-01-10,2026-12-31,Active,Brand Awareness,165341.57,Linear,Last Touch
+CMP002,back-to-work,2025-01-02,2026-12-13,Active,Lead Generation,120964.72,Linear,Last Touch
+CMP003,black-friday,2025-01-03,2026-12-30,Active,Sales,183485.42,Linear,Last Touch
+CMP004,case-study-promo,2025-01-08,2026-12-24,Active,Lead Generation,163890.52,Linear,Last Touch
+CMP005,developer-outreach,2025-01-13,2026-12-03,Active,Lead Generation,172256.61,Linear,Last Touch
+CMP006,free-trial-push,2025-01-04,2026-12-20,Active,Conversions,137427.91,Linear,Last Touch
+CMP007,newsletter-growth,2025-01-07,2026-12-30,Active,Lead Generation,189802.62,Linear,Last Touch
+CMP008,partner-comarketing,2025-01-02,2026-12-05,Active,Brand Awareness,147358.52,Linear,Last Touch
+CMP009,retargeting-cart,2025-01-11,2026-12-23,Active,Conversions,160898.75,Linear,Last Touch
+CMP010,spring-launch,2025-01-16,2026-12-15,Active,Product Launch,177317.91,Linear,Last Touch
+CMP011,webinar-q3,2025-01-01,2026-12-27,Active,Lead Generation,200941.85,Linear,Last Touch
+CMP012,winback-lapsed,2025-01-08,2026-12-06,Active,Customer Reactivation,190578.99,Linear,Last Touch
